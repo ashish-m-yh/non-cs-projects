@@ -38,7 +38,9 @@ Electroculture is a broad approach of supplying electricity to plants to promote
 Water is the universal solvent and thus, a carrier of various energies in the form of ions or elements mixed in it.The addition of some substance to it can make the water more potent for plant growth. The following additives can be experimented with -
 
 a) Mineralized water
+
 b) Copper addition to water
+
 c) Cow-dung ash added to water to provide Calcium and other trace elements
 
 This can positively impact critical mineral absorption for benefit of plants. 
