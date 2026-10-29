@@ -64,4 +64,21 @@ For energy self-reliance for cooking and heating, it is desirable to explore alt
 
 ## Ethanol Production for Fuel
 
+# Learning and Project Goals
+
+## Philosophy - Greek, Existential, History of Philosophy
+## Math
+### Trignometry
+### Number theory and series
+### Linear Algebra
+### Calculus
+## Astronomy
+## Engineering Physics
+## Chemistry
+### History of Chemistry
+## Darshan Shastra
+## Ayurveda
+### Ashtang Hridayam
+## Computer Science
+### Cryptography and cybersecurity
 Ethanol is inflammable and can be a fuel for cooking and heating. For energy independence, one might want to produce ethanol from sugar for this purpose.
