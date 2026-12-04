@@ -1,4 +1,4 @@
-# STEM Projects Pipeline
+# Projects Pipeline
 
 This is a space to enumerate hobby science projects which are outside Computer Science / IT and a central place to maintain documentation of them. As each project is explored, each will have a page dedicated to it.
 
@@ -64,6 +64,10 @@ For energy self-reliance for cooking and heating, it is desirable to explore alt
 
 ## Ethanol Production for Fuel
 Ethanol is inflammable and can be a fuel for cooking and heating. For energy independence, one might want to produce ethanol from sugar for this purpose.
+
+### Micro-investing
+
+Working with NayakFin towards micro-financing of small businesses/startups through crowdfunding and other models. We are targeting growth-stage startups only.
 
 # Learning and Project Goals
 
