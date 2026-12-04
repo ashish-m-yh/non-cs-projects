@@ -67,17 +67,26 @@ Ethanol is inflammable and can be a fuel for cooking and heating. For energy ind
 
 # Learning and Project Goals
 
-## Philosophy - Greek, Existential, History of Philosophy
+## Philosophy - Greek, Existential, History of Philosophy, Japanese
 ## Math
 ### Trignometry
 ### Number theory and series
-### Linear Algebra
+### Linear and Non-Linear Algebra
 ### Calculus
+### Numerical Methods
+### Determinants and Matrices
+### FFT
+### Trignometry
 ## Astronomy
+### Surya Siddhanta in Python
 ## Engineering Physics
 ## Chemistry
 ### History of Chemistry
+### Electrolysis experiments
 ## Darshan Shastra
+### Ontology building
+### Ant Colony Optimization
+### Logical reasoning
 ## Ayurveda
 ### Ashtang Hridayam
 ## Computer Science
